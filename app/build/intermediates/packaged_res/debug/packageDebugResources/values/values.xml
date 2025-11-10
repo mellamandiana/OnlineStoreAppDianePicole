@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="purple_500">#F70095</color>
+    <color name="purple_700">#FF66C8</color>
+    <color name="teal_200">#FFC4E7</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Online Store</string>
+    <style name="Theme.OnlineStore" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF66C8</item>
+        <item name="colorPrimaryVariant">@color/black</item>
+        <item name="colorAccent">@color/teal_200</item>
+    </style>
+</resources>

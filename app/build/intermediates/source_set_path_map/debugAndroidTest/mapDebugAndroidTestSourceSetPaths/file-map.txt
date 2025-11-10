@@ -1,0 +1,4 @@
+com.example.onlinestore.test.app-androidTest-0 /Users/dgomez/Downloads/OnlineStoreApp 22/app/build/generated/res/resValues/androidTest/debug
+com.example.onlinestore.test.app-mergeDebugAndroidTestResources-1 /Users/dgomez/Downloads/OnlineStoreApp 22/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.example.onlinestore.test.app-mergeDebugAndroidTestResources-2 /Users/dgomez/Downloads/OnlineStoreApp 22/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.example.onlinestore.test.app-debugAndroidTest-3 /Users/dgomez/Downloads/OnlineStoreApp 22/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

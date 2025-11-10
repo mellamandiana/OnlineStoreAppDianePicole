@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pink palette centered on #f70095 -->
+    <color name="purple_500">#F70095</color> <!-- main pink -->
+    <color name="purple_700">#FF66C8</color> <!-- darker pink -->
+    <color name="teal_200">#FFC4E7</color>  <!-- light pink accent -->
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

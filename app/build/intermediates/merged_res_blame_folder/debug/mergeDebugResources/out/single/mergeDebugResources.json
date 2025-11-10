@@ -1,0 +1,146 @@
+[
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/layout_item_product.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/layout/item_product.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/drawable_ic_jewelry_earrings.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/drawable/ic_jewelry_earrings.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/mipmap-xxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/drawable_ic_logo_shop.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/drawable/ic_logo_shop.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/mipmap-xxxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/mipmap-mdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/drawable_ic_jewelry_default.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/drawable/ic_jewelry_default.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/mipmap-mdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/layout_activity_register.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/drawable_ic_jewelry_leather.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/drawable/ic_jewelry_leather.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/layout_activity_splash.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/drawable_ic_jewelry_choker.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/drawable/ic_jewelry_choker.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/drawable_btn_secondary_rounded.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/drawable/btn_secondary_rounded.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/drawable_ic_profile_avatar.png.flat",
+        "source": "com.example.onlinestore.app-main-34:/drawable/ic_profile_avatar.png"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/mipmap-xxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/drawable_btn_outline_rounded.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/drawable/btn_outline_rounded.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/drawable_ic_jewelry_necklace.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/drawable/ic_jewelry_necklace.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/drawable_ic_jewelry_chain.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/drawable/ic_jewelry_chain.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/drawable_ic_logo_jewelry_pink.png.flat",
+        "source": "com.example.onlinestore.app-main-34:/drawable/ic_logo_jewelry_pink.png"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/layout_activity_profile.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/drawable_ic_jewelry_ring.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/drawable/ic_jewelry_ring.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/layout_activity_login.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/layout_activity_product_form.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/layout/activity_product_form.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/layout_activity_product_list.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/layout/activity_product_list.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/drawable_ic_jewelry_bracelet.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/drawable/ic_jewelry_bracelet.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/layout_activity_cart.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/layout/activity_cart.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/drawable_btn_small_rounded.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/drawable/btn_small_rounded.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/mipmap-xhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/mipmap-xxxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/mipmap-xhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/mipmap-hdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/layout_item_cart.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/layout/item_cart.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/mipmap-hdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/layout_activity_welcome.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/layout/activity_welcome.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/drawable_ic_jewelry_studs.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/drawable/ic_jewelry_studs.xml"
+    },
+    {
+        "merged": "com.example.onlinestore.app-debug-32:/drawable_btn_primary_rounded.xml.flat",
+        "source": "com.example.onlinestore.app-main-34:/drawable/btn_primary_rounded.xml"
+    }
+]
